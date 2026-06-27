@@ -378,7 +378,7 @@ const AppWrapper = observer(() => {
         [key: string]: string;
     };
     const { clear } = summary_card;
-const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER, AUTO_BOTS } = DBOT_TABS;
+    const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER, AUTO_BOTS } = DBOT_TABS;
     const init_render = React.useRef(true);
     const hash = [
         'bot_ideas',
@@ -710,7 +710,7 @@ const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER,
         }
     };
     // [/AI]
-    
+
     return (
         <React.Fragment>
             <div className='main'>
@@ -817,7 +817,7 @@ const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER,
                                     <ManualTrading />
                                 </div>
                             )}
-                            {show_scanner ? (
+                            {show_scanner && (
                                 <div
                                     label={
                                         <>
@@ -833,8 +833,8 @@ const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER,
                                 >
                                     <Scanner />
                                 </div>
-                            ) : null}
-                            {show_auto_trades && (
+                            )}
+                            {show_auto_bots && (
                                 <div
                                     label={
                                         <>
@@ -850,7 +850,7 @@ const { BOT_BUILDER, BOT_IDEAS, DASHBOARD, AUTO_TRADES, MANUAL_TRADING, SCANNER,
                                 >
                                     <AutoBots />
                                 </div>
-                            ) : null}
+                            )}
                             <div
                                 label={
                                     <>
